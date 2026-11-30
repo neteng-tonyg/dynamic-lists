@@ -233,18 +233,16 @@
           "azureedge.net",
           "bing.com",
           "mm.bing.net",
+          "edgesuite.net",
+          "edge.microsoft.com",
+          "edge.microsoftapp.net",
           "hockeyapp.net",
           "live.com",
           "live.net",
           "microsoft.com",
-          "microsoft.com",
-          "edge.microsoft.com",
           "microsoftonline.com",
-          "word.cloud.microsoft",
-          "svc.cloud.microsoft",
           "msedge.net",
           "wac-dc-msedge.net",
-          "edgesuite.net",
           "oaspapps.com",
           "office.com",
           "office.net",
@@ -254,11 +252,26 @@
           "outlook.com",
           "outlook.live.com",
           "skype.com",
+          "static.microsoft",
           "windows.com",
-          "blob.core.windows.net"
+          "core.windows.net"
             ]
         },
-
+    {
+      "notes": "Microsoft/ Office hosts",
+      "action": "allow",
+      "ports": "443",
+      "process": "any",
+      "protocol": "tcp",
+      "remote-hostnames": [
+        "delivery.mp.microsoft.com",
+        "word.cloud.microsoft",
+        "svc.cloud.microsoft",
+        "onecdn.static.microsoft",
+        "blob.core.windows.net",
+        "microsoft.map.fastly.net"
+      ]
+    },
       {
       "notes": "411 Bitdefender WWW",
       "action": "allow",
@@ -311,7 +324,7 @@
     {
       "notes" : "425 Mail Servers",
       "action": "allow",
-      "ports": "443, 2083",
+      "ports": "443, 465, 587, 993,  2083",
       "process" : "any",
       "protocol": "tcp",
       "remote-domains": [
@@ -319,6 +332,8 @@
 	    "nixihost.com",
 	    "audaxum.me",
 	    "goethals.us",
+        "imap.mail.com",
+        "smtp.mail.com",
         "mail.com"
           ]
     },
@@ -346,6 +361,7 @@
         "lifewire.com",
         "supermedia.com",
         "edgedl.me.gvt1.com",
+        "account.jetbrains.com",
         "costco.com",
         "pbs.org",
         "band.us",
@@ -376,6 +392,10 @@
         "www.whatismyipaddress.com",
         "iplookup.com",
         "noip.com",
+        "root-servers.net",
+        "mit.edu",
+        "nist.gov",
+        "yahoo.com",
 		"check-host.net"
 
       ]
@@ -391,6 +411,7 @@
         "brave.com",
         "bravesoftware.com",
         "librewolf.com",
+        "librewolf.net",
         "duck.ai",
         "duckduckgo.com",
         "dogpile.com",

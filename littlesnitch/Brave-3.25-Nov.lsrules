@@ -3,7 +3,6 @@
    "description" :
     "AnyProc + MajorDomains+Reddit+Lucid+Plex+Filen",
   "rules": [
-
     {
       "notes" : "Random AI domains",
       "action": "allow",
@@ -34,8 +33,8 @@
 		"mail.com",
         "okta.com",
         "sentry.io",
-		"reco.ai",
-		"hybrid.ai"
+		"",
+		"update.librewolf.net"
         ]
     },
     {

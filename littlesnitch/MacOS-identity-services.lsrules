@@ -1,0 +1,32 @@
+{
+  "description" : "MacOS identyservices rules & IP addresses",
+  "name" : "identityservices_rules",
+  "rules" : [
+    {
+      "action" : "allow",
+      "ports" : "80, 443",
+      "process" : "\/System\/Library\/PrivateFrameworks\/IDS.framework\/identityservicesd.app\/Contents\/MacOS\/identityservicesd",
+      "protocol" : "tcp",
+      "remote-addresses" : [
+            "17.188.143.*",
+        "17.188.171.*",
+        "17.188.178.*",
+        "17.188.179.*",
+        "17.188.183.*"
+      ]
+    },
+    {
+      "action" : "allow",
+      "ports" : "3480-3499",
+      "process" : "\/System\/Library\/PrivateFrameworks\/IDS.framework\/identityservicesd.app\/Contents\/MacOS\/identityservicesd",
+      "protocol" : "udp",
+      "remote-addresses" : [
+            "17.188.143.*",
+        "17.188.171.*",
+        "17.188.178.*",
+        "17.188.179.*",
+        "17.188.183.*"
+      ]
+    }
+  ]
+}
