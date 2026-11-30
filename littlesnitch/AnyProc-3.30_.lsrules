@@ -257,21 +257,6 @@
           "core.windows.net"
             ]
         },
-    {
-      "notes": "Microsoft hosts",
-      "action": "allow",
-      "ports": "443",
-      "process": "any",
-      "protocol": "tcp",
-      "remote-hostnames": [
-        "delivery.mp.microsoft.com",
-        "word.cloud.microsoft",
-        "svc.cloud.microsoft",
-        "onecdn.static.microsoft",
-        "blob.core.windows.net",
-        "microsoft.map.fastly.net"
-         ]
-    },
       {
       "notes": "411 Bitdefender WWW",
       "action": "allow",
