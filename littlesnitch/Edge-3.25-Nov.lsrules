@@ -70,7 +70,7 @@
      "notes" : "Plex, Filen, Seedbox ",
       "action" : "allow",
       "ports" : "443",
-      "process" : "\/Applications\/Firefox.app\/Contents\/MacOS\/firefox",
+      "process" : "\/Applications\/Microsoft Edge.app\/Contents\/MacOS\/Microsoft Edge",
       "protocol" : "tcp",
       "remote-domains" : [
         "plex.tv",
