@@ -221,7 +221,7 @@
                ]
           },
         {
-        "notes" : "Microsoft/ Office domains",
+        "notes" : "Microsoft domains",
         "action": "allow",
           "ports" : "443",
         "process": "any",
@@ -258,7 +258,7 @@
             ]
         },
     {
-      "notes": "Microsoft/ Office hosts",
+      "notes": "Microsoft hosts",
       "action": "allow",
       "ports": "443",
       "process": "any",
@@ -270,7 +270,7 @@
         "onecdn.static.microsoft",
         "blob.core.windows.net",
         "microsoft.map.fastly.net"
-      ]
+         ]
     },
       {
       "notes": "411 Bitdefender WWW",
