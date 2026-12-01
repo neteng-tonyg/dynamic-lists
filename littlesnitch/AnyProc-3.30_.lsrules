@@ -63,9 +63,9 @@
 	  ]
     },
         {
-        "notes" :  "211-Allow nat-stun-UDP-3478",
+        "notes" :  "211-Allow STUN-NAT-UDP",
         "action" : "allow",
-        "ports" : "3478",
+        "ports" : "3478, 19302",
         "process" : "any",
         "protocol" : "udp",
         "remote" : "any"
@@ -110,8 +110,6 @@
 		  "googleapis.com",
 		  "withgoogle.com",
           "i.google.com",
-		  "stun.google.com",
-		  "stun1.l.google.com",
 		  "accounts.google.com",
 		  "www.gstatic.com",
 		  "gstatic.com",
@@ -191,10 +189,10 @@
         "process": "any",
         "protocol" : "tcp",
         "remote-domains" : [
-            "githubassets.com",
-            "gitlab.com",
-            "gitlab.dev",
-            "gitlab.io",
+           "githubassets.com",
+           "gitlab.com",
+           "gitlab.dev",
+           "gitlab.io",
            "githubusercontent.com",
            "github.com",
            "github.dev",
@@ -221,7 +219,7 @@
                ]
           },
         {
-        "notes" : "Microsoft domains",
+        "notes" : "Microsoft Domains",
         "action": "allow",
           "ports" : "443",
         "process": "any",
@@ -232,6 +230,7 @@
           "azurefed.com",
           "azureedge.net",
           "bing.com",
+          "bing.net",
           "mm.bing.net",
           "edgesuite.net",
           "edge.microsoft.com",
@@ -257,6 +256,26 @@
           "core.windows.net"
             ]
         },
+
+        {
+      "notes": "Microsoft Hosts",
+      "action": "allow",
+      "ports": "443",
+      "process": "any",
+      "protocol": "tcp",
+      "remote-hosts": [
+        "delivery.mp.microsoft.com",
+        "word.cloud.microsoft",
+        "edge.microsoft.com",
+        "svc.cloud.microsoft",
+        "onecdn.static.microsoft",
+        "delivery.mp.microsoft.com",
+        "my.microsoftpersonalcontent.com",
+        "cloudapp.azure.com",
+        "blob.core.windows.net",
+        "microsoft.map.fastly.net"
+         ]
+    },
       {
       "notes": "411 Bitdefender WWW",
       "action": "allow",
@@ -356,7 +375,7 @@
       ]
     },
              {
-      "notes" : "521 Major Tech  Domains 443",
+      "notes" : "521 Major Tech Domains 443",
       "action": "allow",
       "ports": "443",
        "process" : "any",
@@ -381,6 +400,8 @@
         "mit.edu",
         "nist.gov",
         "yahoo.com",
+        "amazon.com",
+        "m.media-amazon.com",
 		"check-host.net"
 
       ]
@@ -395,6 +416,7 @@
         "bing.com",
         "brave.com",
         "bravesoftware.com",
+        "update.librewolf.net",
         "librewolf.com",
         "librewolf.net",
         "duck.ai",

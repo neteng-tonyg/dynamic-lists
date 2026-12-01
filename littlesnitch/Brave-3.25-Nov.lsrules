@@ -1,5 +1,5 @@
 {
-  "name": "Brave-3.25-Nov",
+  "name": "Brave-3.5-Dec",
    "description" :
     "AnyProc + MajorDomains+Reddit+Lucid+Plex+Filen",
   "rules": [
@@ -16,6 +16,8 @@
 		"engagement.ai",
 		"reco.ai",
 		"hybrid.ai",
+        "openai.com",
+        "platform.openai.com",
         "huggingface.co"
         ]
     },
@@ -33,8 +35,8 @@
 		"mail.com",
         "okta.com",
         "sentry.io",
-		"",
-		"update.librewolf.net"
+		"reco.ai",
+		"hybrid.ai"
         ]
     },
     {
