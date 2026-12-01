@@ -1,7 +1,7 @@
 {
   "name": "AnyProc-v3.30",
   "description":
-     "v3.30 - Standard  traffic: Cloudflare/ Google Block/ Mozilla 443/80, GitHub, Microsoft, Bitdefender, Personal ",
+     "v3.30 - Standard traffic: Cloudflare/ Google/ Mozilla/ GitHub/ Microsoft",
   "rules": [
     {
     "notes ": "000-Default Deny Quic",
@@ -13,7 +13,7 @@
     "remote": "any"
     },
     {
-    "notes" : "003-Default deny WWW/443",
+    "notes" : "005-Default deny WWW/443",
     "priority" : "high",
     "action" : "deny",
     "ports" : "443",
@@ -22,6 +22,8 @@
     "remote-domains" : [
       "facebook.com",
       "facebook.net",
+      "instagram.com",
+      "instagram.net",
       "tiktokcdn.com",
       "g.doubleclick.net",
       "static.doubleclick.net"
@@ -42,11 +44,11 @@
 	  ]
     },
         {
-      "notes" : "117-Deny Google Analytics Hosts",
+      "notes" : "113-Deny Google Analytics Hosts",
       "action" : "deny",
       "ports" : "443",
       "priority" : "high",
-        "process" : "any",
+      "process" : "any",
       "protocol" : "tcp",
       "remote-hosts" : [
 	    "i.doubleclick.net",
@@ -71,12 +73,12 @@
         "remote" : "any"
         },
        {
-	  "notes" : "222-Allow Cloudflare ports 80,443",
-      "action": "allow",
-      "ports": "80, 443",
-      "process" : "any",
-      "protocol": "tcp",
-      "remote-domains": [
+	    "notes" : "222-Allow Cloudflare  80,443",
+        "action": "allow",
+        "ports": "80, 443",
+        "process" : "any",
+        "protocol": "tcp",
+        "remote-domains": [
         "cloudflare.com",
         "cloudflare.net",
         "cloudflare-dns.com",
