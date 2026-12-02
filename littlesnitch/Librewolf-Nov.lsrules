@@ -11,6 +11,9 @@
       "protocol": "tcp",
       "remote-domains": [
         "duck.ai",
+        "chatgpt.com",
+        "openai.com",
+        "platform.openai.com",
 		"urboscribe.ai",
 		"factors.ai",
 		"engagement.ai",
@@ -34,9 +37,8 @@
 		"videolan.org",
 		"mail.com",
         "okta.com",
-        "sentry.io",
-		"reco.ai",
-		"hybrid.ai"
+        "sentry.io"
+
         ]
     },
     {
@@ -62,10 +64,13 @@
       "protocol": "tcp",
       "remote-domains": [
         "lucid.app",
+        "event.lucid.app",
+        "data.lucid.app",
         "excalidraw.com",
         "lucidcdn.net",
+        "lucidchart.com",
         "lucidchart.net"
         ]
-    }
+    },
   ]
 }

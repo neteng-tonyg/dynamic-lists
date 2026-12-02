@@ -109,10 +109,12 @@
 		  "googletagservices.com",
           "www.googleadservices.com",
           "clients6.google.com",
+          "update.googleapis.com",
 		  "googleapis.com",
 		  "withgoogle.com",
           "i.google.com",
-		  "accounts.google.com",
+          "gvt1.com",
+          "1e100.net",
 		  "www.gstatic.com",
 		  "gstatic.com",
 			"youtube.com",
@@ -132,6 +134,7 @@
           "news.google.com",
           "calendar.google.com",
           "workspace.google.com",
+          "update.googleapis.com",
           "i.google.com",
 		  "update.googleapi.com",
 		  "accounts.google.com",
@@ -140,6 +143,20 @@
 		  "c.youtube.com",
           "m.youtube.com",
 		  "accounts.youtube.com"
+            ]
+      },
+    {
+      "notes" : "255-Amazon Domains 443",
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "any",
+      "protocol" : "tcp",
+      "remote-domains" :[
+          "us-east-1.amazonaws.com",
+          "us-east-2.amazonaws.com",
+          "us-s3.amazonaws.com",
+          "us-gov-west-1.compute.amazonaws.com",
+          "eu-west-1.elb.amazonaws.com"
             ]
       },
       {
@@ -254,8 +271,7 @@
           "outlook.live.com",
           "skype.com",
           "static.microsoft",
-          "windows.com",
-          "core.windows.net"
+          "windows.com"
             ]
         },
 
@@ -274,6 +290,7 @@
         "delivery.mp.microsoft.com",
         "my.microsoftpersonalcontent.com",
         "cloudapp.azure.com",
+        "core.windows.net",
         "blob.core.windows.net",
         "microsoft.map.fastly.net"
          ]
@@ -372,12 +389,11 @@
         "pbs.org",
         "band.us",
         "flickr.com",
-        "ext.to",
         "pages.dev"
       ]
     },
              {
-      "notes" : "521 Major Tech Domains 443",
+      "notes" : "521 Tech Domains 443",
       "action": "allow",
       "ports": "443",
        "process" : "any",
@@ -388,14 +404,15 @@
         "meraki.net",
         "paloaltonetworks.com",
         "fortinet.com",
-        "chatgpt.com",
-        "openai.com",
-        "platform.openai.com",
         "ubuntu.com",
         "broadcom.com",
+        "hpe.com",
+        "www5.hpe.com",
         "resilio.com",
+        "dropbox.com",
         "whatismyipaddress.com",
         "www.whatismyipaddress.com",
+        "akamaiedge.net",
         "iplookup.com",
         "noip.com",
         "root-servers.net",
@@ -409,7 +426,7 @@
       ]
     },
     {
-      "notes": "513 Major Domains 443",
+      "notes": "513 Domains-2 443",
       "action": "allow",
       "ports": "443",
       "process": "any",
@@ -424,7 +441,6 @@
         "duck.ai",
         "duckduckgo.com",
         "dogpile.com",
-        "linkedin.com",
         "licdn.com",
         "btloader.com",
         "sentry.io",
@@ -432,10 +448,8 @@
         "www.eff.org",
         "obdev.net",
         "obdev.at",
-        "dropbox.com",
-        "flickr.com",
-        "ext.to",
-        "huggingface.co"
+        "flickr.com"
+
       ]
     }
     ]
